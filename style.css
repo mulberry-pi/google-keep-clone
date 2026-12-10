@@ -258,9 +258,10 @@ input:focus {
     background: rgba(0,0,0,0.5);
     width: 100%;
     height: 100%;
+    visibility: hidden;
 }
 
-.modal-content {
+.modal .modal-content {
     width: 589px;
     position: relative;
     top: 30%;
